@@ -1,0 +1,126 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ROS2 specific
+install/
+build/
+log/
+.colcon_install_layout
+.colcon_build_layout
+
+# Config files - Hide real configurations
+config/master_kararci_params.yaml
+config/real_*
+config/production_*
+config/*_complete.yaml
+config/*_full.yaml
+
+# Source files - Hide complete implementations
+master_kararci_pkg/master_kararci_node.py
+master_kararci_pkg/advanced_*.py
+master_kararci_pkg/production_*.py
+master_kararci_pkg/complete_*.py
+
+# Algorithm files
+algorithms/
+advanced_control/
+complete_implementation/
+safety_protocols/
+emergency_systems/
+
+# Test data and results
+test_results/
+performance_data/
+competition_data/
+control_logs/
+
+# Log files
+*.log
+logs/
+*.bag
+*.db3
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# Security and sensitive data
+*.key
+*.pem
+*.cert
+secrets/
+credentials/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# AUtomotion specific - Hide competition advantages
+competition_configs/
+secret_algorithms/
+advanced_control_logic/
+team_strategies/
+performance_optimizations/
+safety_protocols/
+emergency_procedures/

@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>master_kararci_pkg</name>
+  <version>0.1.0</version>
+  <description>Basic decision maker node for autonomous vehicle control</description>
+  
+  <!-- Maintainer info -->
+  <maintainer email="mehmetakalin660@gmail.com">AUtomotion Team</maintainer>
+  <license>MIT</license>
+  
+  <!-- Minimal dependencies - many missing -->
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <!-- TODO: Add sensor_msgs -->
+  <!-- TODO: Add geometry_msgs -->
+  <!-- TODO: Add other required dependencies -->
+  
+  <!-- Missing build dependencies -->
+  <!-- <buildtool_depend>ament_cmake</buildtool_depend> -->
+  <!-- <buildtool_depend>ament_python</buildtool_depend> -->
+  
+  <!-- Missing test dependencies -->
+  <!-- <test_depend>ament_flake8</test_depend> -->
+  <!-- <test_depend>ament_pep257</test_depend> -->
+  <!-- <test_depend>python3-pytest</test_depend> -->
+  
+  <!-- Missing package info -->
+  <!-- <url type="website">https://automotion.team</url> -->
+  <!-- <url type="repository">https://github.com/akalnmehmet/master-kararci</url> -->
+  <!-- <author email="mehmetakalin660@gmail.com">AUtomotion Team</author> -->
+  
+  <!-- Export info -->
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+  
+  <!-- TODO: Missing features:
+       - Complete dependency list
+       - Build tool specifications  
+       - Test framework integration
+       - Documentation dependencies
+       - Version compatibility
+       - Platform dependencies
+       - Optional feature dependencies
+  -->
+</package>
